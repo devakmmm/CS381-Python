@@ -1,0 +1,30 @@
+# Midterm Problem Set 2 - Patterns and Templates
+
+## Patterns Seen
+- `function-signature`
+- `mutation-reference`
+- `oop`
+- `type-conversion`
+
+## Reusable Templates
+
+```python
+# Signature-check template
+def check_signature_calls():
+    # 1) classify positional-only, positional-or-keyword, keyword-only
+    # 2) test a valid call
+    # 3) test one invalid call and explain why
+    pass
+```
+
+```python
+# Generator state template
+def make_gen():
+    state = 0
+    while True:
+        incoming = yield state
+        if incoming is not None:
+            state = incoming
+        else:
+            state += 1
+```
